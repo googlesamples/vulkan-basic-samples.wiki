@@ -18,6 +18,9 @@ Samples by default choose gnustl_static, so shaderc need to be built with gnustl
 
 This process is required to build Hologram and demo sample.
 
-####Step 3: (Optional) Build Android Studio project file. This step is optional as the repository includes a pregenerated project files that includes All ABIs.
-
+3. Build Android Studio project file
+* Change [project template files](https://github.com/googlesamples/vulkan-basic-samples/tree/master/API-Samples/android/project_template)
+* Re-generate project files with
+```java
 cmake -DANDROID=ON -DANDROID_ABI=[armeabi-v7a|arm64-v8a|x86|x86_64|all(default)]
+```
