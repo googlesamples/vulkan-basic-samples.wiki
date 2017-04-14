@@ -1,0 +1,1 @@
+Build Script in API-Samples are generated during upstream repo syncing up process. If for some reason (like using different stlport) you like to generate scripts yourself, the procedure described here might be helpful.
