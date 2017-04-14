@@ -15,7 +15,7 @@ APP_STL can be:
 * c++_static
 * c++_shared
   
-Samples by default choose gnustl_static, so shaderc need to be built with gnustl_static by default. When you want to use different stlport in the sample, shaderc should be be built with the same stlport.
+Samples by default choose gnustl_static, so shaderc needs to be built with gnustl_static too. When you want to use different stlport in the sample, shaderc should be be built with the same stlport flavor.
 
 3. Sync external project and generate files. In a command-prompt navigate to repo root, run the following commands
 ```java
